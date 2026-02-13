@@ -1,0 +1,19 @@
+# 音频数据
+audio/raw/
+audio/sliced_eason/
+audio/denoised_eason/
+audio/asr_output/
+
+# GPT-SoVITS (too large, install separately)
+GPT-SoVITS/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Output
+*.wav
+!audio/
+output/
