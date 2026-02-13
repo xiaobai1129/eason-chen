@@ -1,19 +1,19 @@
-# 音频数据
-audio/raw/
-audio/sliced_eason/
-audio/denoised_eason/
-audio/asr_output/
-
-# GPT-SoVITS (too large, install separately)
+# ===== 大文件 (通过 data_pack.tar.gz 单独传输) =====
+audio/
 GPT-SoVITS/
 
-# Python
+# ===== Python =====
 __pycache__/
 *.pyc
 *.pyo
-.DS_Store
+*.egg-info/
 
-# Output
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== 临时文件 =====
 *.wav
-!audio/
 output/
+*.tar.gz
